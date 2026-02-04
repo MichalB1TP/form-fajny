@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 10px;
+        }
+        #kontener {
+            width: 100%;
+        }
+        #imienazwisko, #email, #wybieranie, #poletekstu {
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            display: block;
+        }
+        #imienazwisko, #email, #wybieranie {
+            height: 45px;
+        }
+        #poletekstu {
+            resize: none;
+        }
+        #imienazwisko:focus, #email:focus, #wybieranie:focus, #poletekstu:focus {
+            outline: none;
+            border: 2px solid #555;
+            padding: 9px;
+        }
+        #wyslij {
+            width: 100%;
+            height: 45px;
+            border-radius: 10px;
+            border: none;
+            background: #222;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        #wyslij:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <div id="kontener">
+        <form>
+            <label for="imienazwisko">Imię i Nazwisko</label>
+            <input type="text" id="imienazwisko">
+            
+            <label for="email">E-mail</label>
+            <input type="email" id="email">
+            
+            <label for="wybieranie">Najlepszy artysta:</label>
+            <select id="wybieranie">
+                <option value="" disabled selected>--Wybierz--</option>
+                <option value="weekend">Radosław Liszewski</option>
+                <option value="weekend">Adam Łazowski</option>
+                <option value="weekend">Bernard Mikulski</option>
+                <option value="weekend">Karol Skrobański</option>
+            </select>
+            
+            <label for="poletekstu">Wiadomość:</label>
+            <textarea id="poletekstu" rows="4"></textarea>
+            
+            <input type="submit" id="wyslij" value="Wyślij">
+        </form> 
+    </div>
+</body>
+</html>
